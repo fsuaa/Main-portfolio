@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../my-site/.vscode"
+		},
+		{
+			"path": "../../my-site/css"
+		},
+		{
+			"path": "../../my-site/fonts"
+		},
+		{
+			"path": "../../my-site/images"
+		},
+		{
+			"path": "../../my-site/js"
+		}
+	]
+}
